@@ -6,34 +6,22 @@
   <title>FloorStamp — Gizlilik Politikası</title>
   <meta name="description" content="FloorStamp 1.0 gizlilik politikası. Cihazda saklanan tarama kayıtları, konum izni ve dosya paylaşımı.">
   <link rel="stylesheet" href="stil.css">
+  <link rel="icon" href="gorseller/ikon.png">
 </head>
 <body>
-  <header class="topbar">
-    <div class="wrap topbar-inner">
-      <a class="brand" href="index.html">
-        <svg class="brand-mark" viewBox="0 0 1024 1024" aria-hidden="true">
-          <rect width="1024" height="1024" rx="220" fill="#131f35"/>
-          <circle cx="512" cy="512" r="392" fill="none" stroke="#f59b38" stroke-width="46"/>
-          <circle cx="512" cy="512" r="340" fill="none" stroke="#f59b38" stroke-width="10" opacity="0.8"/>
-          <path fill="#ffffff" d="M 296 308 H 556 V 354 H 516 V 492 H 470 V 354 H 342 V 670 H 448 V 716 H 296 Z M 626 308 H 728 V 478 H 682 V 354 H 626 Z M 682 556 H 728 V 716 H 568 V 670 H 682 Z M 556 492 H 682 V 536 H 556 Z"/>
-          <path d="M 448 693 L 448 573" stroke="#f59b38" stroke-width="20" stroke-linecap="round"/>
-          <path d="M 448 573 A 120 120 0 0 1 568 693" fill="none" stroke="#f59b38" stroke-width="18" stroke-linecap="round"/>
-        </svg>
-        <span>FloorStamp</span>
-      </a>
-      <nav class="nav" aria-label="Ana menü">
-        <a href="index.html">Ana Sayfa</a>
-        <a href="index.html#ekranlar">Ekranlar</a>
-        <a href="index.html#testflight" class="nav-cta">TestFlight ile Dene</a>
-      </nav>
-    </div>
-  </header>
-
-  <main class="doc-wrap">
+<header class="wrap bar">
+  <a class="brand" href="index.html"><img width="42" height="42" alt="" src="gorseller/ikon.png">FloorStamp</a>
+  <nav aria-label="Ana menü">
+    <a class="desktop" href="index.html">Ana sayfa</a>
+    <a href="gizlilik.html" aria-current="page">Gizlilik</a>
+    <a href="index.html#destek" class="support">Destek</a>
+  </nav>
+</header>
+<main class="doc-wrap">
     <article class="doc-card">
       <p class="eyebrow">Gizlilik ve Güvenlik</p>
       <h1>FloorStamp Gizlilik Politikası</h1>
-      <p class="doc-date">Son güncelleme · 6 Aralık 2026</p>
+      <p class="doc-date">Son güncelleme · 12 Aralık 2026</p>
 
       <p>FloorStamp, iPhone ve iPad'in LiDAR tarayıcısıyla evlerin kat planını, PDF'ini ve 3D modelini oluşturur. Bu politika App Store'daki 1.0 sürümü için geçerlidir.</p>
 
@@ -46,17 +34,18 @@
 
       <h2>Kamera ve LiDAR</h2>
       <p>Kamera ve LiDAR odaların ölçülerini almak ve planı oluşturmak için kullanılır. Uygulama, tarama sırasında çektiği fotoğraf karelerini plan, ölçüler ve 3D modelle birlikte cihazınızda saklar. Bu kareler plan oluşturulurken bazı ayrıntıları doğrulamak için kullanılabilir.</p>
-      <p>Tarama videosu varsayılan olarak kapalıdır. Ayarlar'dan <strong>Tarama videosu kaydet</strong> seçeneğini açarsanız, yapılan taramalarda video klipleri de cihazınızda saklanabilir.</p>
+      <p>Tarama videosu varsayılan olarak kapalıdır. Ayarlar'dan <strong>Tarama videosu kaydet</strong> seçeneğini açarsanız, sessiz video klipleri de cihazınızda saklanır. Fotoğrafların yetersiz kaldığı yerlerde uygulama bu videolardan konumu bilinen kareleri inceleyebilir. Görüntü seçimine yardımcı olan Core ML modeli cihazınızda çalışır.</p>
 
       <h2>Konum</h2>
       <p>Konum izni verirseniz uygulama, proje adresini otomatik bulmak ve planda kuzeyi göstermek için konum hizmetlerini kullanabilir. Otomatik adres bulma sırasında iOS, konum bilgisini Apple'ın adres bulma hizmetine gönderir. Konum koordinatları ve bulunan adres cihazınızdaki proje kaydında saklanabilir. Konum izni vermeden de tarama yapabilir ve adresi elle girebilirsiniz.</p>
 
       <h2>Paylaşım</h2>
       <p>Plan, PDF ve 3D model dosyalarını iOS paylaşım menüsünden istediğiniz uygulamayı ve alıcıyı seçerek paylaşabilirsiniz.</p>
+      <p>Yedeğe fotoğraf ve video eklemeyi seçerseniz bu görüntüler de yedek dosyasına girer. Yedeği kendi cihazınıza veya seçtiğiniz depolama hizmetine kaydedebilirsiniz.</p>
+      <h2>Gönüllü hata bildirimi</h2>
       <p><strong>Taramayı geliştiriciye gönder</strong> seçeneği, bir tarama sorununu incelemek için paylaşabileceğiniz bir dosya hazırlar. Dosyada plan, ham LiDAR verisi, 3D model, varsa fotoğraf ve video, proje adı, adresi, konumu ve notları ile uygulama sürümü ve cihaz modeli bulunabilir. Dosyayı kime, hangi kanaldan göndereceğinizi iOS paylaşım menüsünde siz seçersiniz. Dosyayı hazırlamak tek başına gönderim başlatmaz.</p>
       <p>Geliştiriciye gönderdiğiniz rapor, bildirdiğiniz sorunu incelemek ve planlama doğruluğunu iyileştirmek için kullanılır. Gönderdiğiniz raporun silinmesini aşağıdaki iletişim adresinden talep edebilirsiniz.</p>
 
-      <h2>Test sürümü (TestFlight)</h2>
       <p>TestFlight üzerinden test ediyorsanız, Apple çökme raporlarını ve sizin gönderdiğiniz geri bildirimleri (ekran görüntüsü ve not) bize iletebilir. Bu veriler yalnızca uygulamayı geliştirmek için kullanılır.</p>
 
       <h2>Verilerinizi silme</h2>
@@ -67,15 +56,9 @@
     </article>
   </main>
 
-  <footer>
-    <div class="wrap footer-inner">
-      <span>© 2026 FloorStamp</span>
-      <div class="footer-links">
-        <a href="index.html">Ana Sayfa</a>
-        <a href="gizlilik.html">Gizlilik Politikası</a>
-        <a href="mailto:agimnat@gmail.com">agimnat@gmail.com</a>
-      </div>
-    </div>
-  </footer>
+  <footer class="wrap bar">
+  <span>© 2026 FloorStamp</span>
+  <nav aria-label="Alt menü"><a href="gizlilik.html">Gizlilik politikası</a><a href="index.html#destek">Destek</a></nav>
+</footer>
 </body>
 </html>
