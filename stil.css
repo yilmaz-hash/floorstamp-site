@@ -25,13 +25,18 @@ nav a:hover,nav a[aria-current] { color:var(--clay) }
 .eyebrow:before { content:""; width:31px; height:2px; background:currentColor }
 h1,h2 { font-family:var(--serif); font-weight:400; line-height:1.04; letter-spacing:-.052em; text-wrap:balance }
 h1 { margin:27px 0 23px; font-size:clamp(49px,5.78vw,79px) }
+@media(min-width:901px) {
+  .hero:lang(en) h1 { font-size:min(5.2vw,69px) }
+}
 h1 em { color:var(--clay) }
 h2 { font-size:clamp(40px,4vw,56px); margin:19px 0 24px }
 p { color:var(--muted); text-wrap:pretty }
 .lead { font-size:clamp(17px,1.44vw,20px); max-width:445px; line-height:1.58 }
-.actions { gap:15px 26px; margin-top:32px; flex-wrap:wrap }
-.button { display:inline-flex; gap:18px; background:var(--ink); color:white; padding:15px 23px; border-radius:8px; font-size:16px; font-weight:600 }
-.button svg { width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:1.8 }
+.actions { gap:12px 22px; margin-top:23px; flex-wrap:wrap }
+.intro .download { margin-bottom:23px }
+.download .note { margin-top:9px; text-wrap:balance }
+.download-end { text-align:center; padding-block:clamp(32px,4vw,56px); border-top:1px solid var(--rule) }
+.button { display:inline-flex; justify-content:center; background:var(--ink); color:white; padding:15px 23px; border-radius:8px; font-size:16px; font-weight:600 }
 .button:hover { background:var(--clay) }
 .link,.doc-card a { text-decoration:underline; text-underline-offset:.29em; text-decoration-thickness:1px; font-weight:550 }
 .link:hover,.doc-card a { color:var(--clay) }
@@ -52,6 +57,10 @@ figure { min-width:0; border:1px solid #ded9cc; border-radius:15px; background:w
 .viewer .plan img { top:53% }
 .viewer :is(.kesit,.gece) img { width:187%; top:47.8% }
 .viewer .duzenle img { height:100%; object-fit:contain }
+/* The English store artwork places the tablet below a headline. */
+#screens .plan img { width:134%; top:31% }
+#screens :is(.kesit,.gece) img { width:178%; top:23% }
+#screens .duzenle img { height:128%; top:36.5% }
 figcaption { padding:4px 4px 0; font-size:14px; color:var(--muted); font-variant-numeric:tabular-nums }
 figcaption strong { color:var(--ink); font-weight:600 }
 .output { background:var(--ink); color:white }
@@ -105,11 +114,11 @@ footer,footer nav { font-size:14px }
   .eyebrow { font-size:10.5px; gap:9px }
   .eyebrow:before { width:23px }
   h1 { margin:17px 0; font-size:clamp(40px,12.4vw,67px) }
+  .hero:lang(en) h1 { font-size:min(12vw,67px) }
   .lead { font-size:16px; line-height:1.55 }
   .actions { margin-top:22px; gap:14px }
   .actions .link { font-size:13px }
-  .button { padding:13px 15px; font-size:14px; gap:11px }
-  .button svg { width:15px }
+  .button { width:100%; padding:13px 15px; font-size:15px }
   .note { margin-top:12px; font-size:13px }
   figure { padding:10px }
   .switch { grid-template-columns:1fr 1fr .78fr 1.2fr; gap:1px }
